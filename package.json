@@ -9,7 +9,8 @@
     "plugin",
     "sanity",
     "sanity-plugin",
-    "sanity-plugin-dashboard"
+    "sanity-plugin-dashboard",
+    "sanity-studio-plugin"
   ],
   "homepage": "https://github.com/stijnelskens/sanity-plugin-plausible-analytics#readme",
   "bugs": {
@@ -49,30 +50,31 @@
     "watch": "pkg-utils watch --strict"
   },
   "dependencies": {
-    "@sanity/dashboard": "^6.0.18"
+    "@sanity/dashboard": "^7.0.0"
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^13.0.0",
-    "@sanity/plugin-kit": "^10.0.9",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/react": "^19.3.0",
-    "oxfmt": "^0.67.0",
-    "oxlint": "^1.82.0",
-    "oxlint-tsgolint": "^7.0.2001",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "sanity": "^6.13.2",
-    "styled-components": "^6.5.3",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.0.2008",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3",
     "yalc": "1.0.0-pre.53"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "sanity": "^5 || ^6.0.0-0"
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {

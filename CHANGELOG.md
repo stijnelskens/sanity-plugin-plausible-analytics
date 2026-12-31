@@ -5,6 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Compatibility
+
+This release supports Sanity Studio v6 and v7. If you're still on Sanity Studio v5, or on v6 below 6.27.0, stay on `sanity-plugin-plausible-analytics@2.x`.
+
+| Requirement | Version               |
+| ----------- | --------------------- |
+| Sanity      | `^6.27.0 \|\| ^7.0.0` |
+| React       | `^19.2.2`             |
+| Node.js     | `>=22.12`             |
+
+### Changed
+
+- **Breaking:** raised the `sanity` peer dependency from `^5 || ^6.0.0-0` to `^6.27.0 || ^7.0.0`, adding Studio v7 support.
+- **Breaking:** raised the `react` peer dependency from `^19.2` to `^19.2.2` and added a `react-dom` peer dependency at `^19.2.2`, matching what Studio v6 and v7 require.
+- **Breaking:** raised the Node.js engine from `>=20.19 <22 || >=22.12` to `>=22.12`, matching Studio v6 and v7.
+- Upgraded `@sanity/dashboard` from `^6.0.18` to `^7.0.0`, the first version that supports Studio v7.
+- Upgraded build tooling: `@sanity/plugin-kit` `^10.0.9` → `^12.3.0`, `@sanity/pkg-utils` `^13.0.0` → `^14.3.8`, `oxfmt` and `oxlint` to the versions plugin-kit 12 expects, and `sanity` (dev) to `^7.1.0`.
+
 ## [2.0.1] - 2026-09-12
 
 ### Added
