@@ -8,12 +8,13 @@
 
 ## Compatibility
 
-| `sanity-plugin-plausible-analytics` | Sanity               | React          |
-| ----------------------------------- | -------------------- | -------------- |
-| `^2.0.0`                            | `^5.0.0 \|\| ^6.0.0` | `^19.2`        |
-| `^1.0.0`                            | `^3.0.0 \|\| ^4.0.0` | `^18 \|\| ^19` |
+| `sanity-plugin-plausible-analytics` | Sanity                | React          |
+| ----------------------------------- | --------------------- | -------------- |
+| `^3.0.0`                            | `^6.27.0 \|\| ^7.0.0` | `^19.2.2`      |
+| `^2.0.0`                            | `^5.0.0 \|\| ^6.0.0`  | `^19.2`        |
+| `^1.0.0`                            | `^3.0.0 \|\| ^4.0.0`  | `^18 \|\| ^19` |
 
-See the [changelog](CHANGELOG.md) for details on what changed in 2.0.0.
+See the [changelog](CHANGELOG.md) for details on what changed in each major.
 
 ## Plausible configuration
 
@@ -31,8 +32,8 @@ pnpm install sanity-plugin-plausible-analytics
 Add it as a plugin inside the dashboardTool in `sanity.config.ts` (or .js):
 
 ```ts
-import {defineConfig} from 'sanity'
 import {dashboardTool} from '@sanity/dashboard'
+import {defineConfig} from 'sanity'
 import {plausibleWidget} from 'sanity-plugin-plausible-analytics'
 
 export default defineConfig({
